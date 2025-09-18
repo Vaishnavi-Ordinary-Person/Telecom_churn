@@ -1,0 +1,5 @@
+Tenure (months),Monthly Charges,output,timestamp
+34,56.95,Prediction: No Churn (Churn Probability: 0.15),2025-09-18 10:02:05.021383
+34,56.95,Prediction: No Churn (Churn Probability: 0.15),2025-09-18 10:02:06.505006
+34,56.95,Prediction: No Churn (Churn Probability: 0.15),2025-09-18 10:02:09.377747
+34,56.95,Prediction: No Churn (Churn Probability: 0.15),2025-09-18 10:02:11.658357
